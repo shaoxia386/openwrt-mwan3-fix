@@ -52,8 +52,10 @@ Collected errors:
 适用于 **aarch64_cortex-a53** + **kernel 6.6.73**（如 Redmi AX6000、小米 AX6000 等 MT7986 机型）。
 
 ```sh
-# 1. 下载本仓库
-git clone https://gitee.com/rensang386/openwrt-mwan3-fix.git
+# 1. 下载本仓库（二选一，<owner> 换成实际仓库归属）
+git clone https://github.com/<owner>/openwrt-mwan3-fix.git
+# 或（国内更快）
+git clone https://gitee.com/<owner>/openwrt-mwan3-fix.git
 cd openwrt-mwan3-fix
 
 # 2. 传到路由器
